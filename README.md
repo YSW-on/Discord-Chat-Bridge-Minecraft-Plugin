@@ -2,6 +2,8 @@
 
 ## Overview
 
+![preview](./preview.gif)
+
 This plugin relays chat bidirectionally between a Minecraft server and a Discord channel. When players link their Discord accounts in-game, only the chat messages of linked players are relayed. It uses [JDA](https://github.com/discord-jda/JDA)(Apache-2.0) and [Paper(26.3)](https://papermc.io).
 
 ## Installation and Configuration
