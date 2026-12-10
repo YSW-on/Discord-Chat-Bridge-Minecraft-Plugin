@@ -47,7 +47,8 @@ public class MinecraftChatListener extends ListenerAdapter implements Listener {
         if (channel == null) return;
 
         String message = PlainTextComponentSerializer.plainText().serialize(event.message());
-        channel.sendMessage("<" + player.getName() + "> " + message).queue();
+        String playerName = PlainTextComponentSerializer.plainText().serialize(player.displayName());
+        channel.sendMessage("<" + playerName + "> " + message).queue();
     }
 
     @Override
