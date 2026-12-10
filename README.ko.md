@@ -2,6 +2,8 @@
 
 ## 개요
 
+![preview](./preview.gif)
+
 마인크래프트 서버와 디스코드 채널 사이의 채팅을 양방향으로 전달하는 플러그인입니다. 플레이어가 게임 안에서 자신의 디스코드 계정을 연동하면, 연동한 플레이어의 채팅만 전달됩니다. [JDA](https://github.com/discord-jda/JDA)(Apache-2.0)와 [Paper(26.3)](https://papermc.io)를 사용했습니다.
 
 ## 설치 및 설정
